@@ -13,9 +13,19 @@
 建议文档内附上详细解题思路
 
 
-HW3 Comments from Yali  
+
+HW3 Comments from Yali
 
 Total: 49/50
 
 2.1 Anomaly should also has a similar time-series plot, not only a range. (-1p)
-3. Maybe there is a statistical plot better. 
+3. Maybe there is a statistical plot better.
+
+
+
+HW4 from lijh（30/30）
+
+1.代码逻辑正确，要素齐全（10p）
+
+2.代码逻辑正确，要素齐全（20p）
+
